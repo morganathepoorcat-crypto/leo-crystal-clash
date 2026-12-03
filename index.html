@@ -1,0 +1,970 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal Clash — LEO Alliance Battle Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css?v=2.0.2">
+<link rel="stylesheet" href="assets/css/tactics.css?v=2.0.1">
+</head><body>
+
+<div class="top-lang-bar">
+  <div class="lb">
+    <button class="lbtn on" data-l="en"><span class="fl">🇬🇧</span> EN</button>
+    <button class="lbtn" data-l="tr"><span class="fl">🇹🇷</span> TR</button>
+    <button class="lbtn" data-l="ru"><span class="fl">🇷🇺</span> RU</button>
+    <button class="lbtn" data-l="ja"><span class="fl">🇯🇵</span> JA</button>
+    <button class="lbtn" data-l="de"><span class="fl">🇩🇪</span> DE</button>
+    <button class="lbtn" data-l="es"><span class="fl">🇪🇸</span> ES</button>
+    <button class="lbtn" data-l="ko"><span class="fl">🇰🇷</span> KO</button>
+    <button class="lbtn" data-l="fr"><span class="fl">🇫🇷</span> FR</button>
+    <button class="lbtn" data-l="id"><span class="fl">🇮🇩</span> ID</button>
+    <button class="lbtn" data-l="ar"><span class="fl">🇸🇦</span> AR</button>
+    <button class="lbtn" data-l="th"><span class="fl">🇹🇭</span> TH</button>
+  </div>
+</div>
+
+<div class="leo-banner">
+  <div class="leo-inner">
+    <div class="leo-logo-wrap">
+      <img src="assets/images/image_1.jpg" alt="LEO Alliance Logo">
+    </div>
+    <div class="leo-text-block">
+      <div class="leo-alliance-name">LEO</div>
+      <div class="leo-alliance-sub">Leon Alliance · R5 Command</div>
+      <div class="leo-tagline">🦁 Claw of Lion</div>
+    </div>
+    <div class="leo-divider"></div>
+    <div class="leo-event-badge">
+      <div class="leo-event-label">Active Event</div>
+      <div class="leo-event-name">Crystal Clash</div>
+      <div class="leo-rank-badge">⚔ Battle Guide</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="vs-banner">
+  <div class="vs-inner">
+
+    <div class="vs-side">
+      <div class="vs-alliance-name leo">[LEO]</div>
+      <div class="vs-logo-ring leo"><img src="assets/images/image_2.jpg" alt="LEO"></div>
+      <div class="vs-tag leo">#357</div>
+      <div class="vs-stats">
+        <div class="vs-stat-row"><span class="vs-stat-label">⚔ WAR PWR</span><span class="vs-stat-val">83,351</span></div>
+        <div class="vs-stat-row"><span class="vs-stat-label">👥 MEMBERS</span><span class="vs-stat-val">30</span></div>
+      </div>
+    </div>
+
+    <div class="vs-center">
+      <div class="vs-text">VS</div>
+      <div class="vs-power-compare">
+        <div class="vs-power-label">War Power</div>
+        <div style="display:flex;justify-content:space-between;width:160px;font-family:'JetBrains Mono',monospace;font-size:.7rem;margin-bottom:3px">
+          <span style="color:#4dd9ac;font-weight:700">53.7%</span>
+          <span style="color:#ef4444;font-weight:700">46.3%</span>
+        </div>
+        <div style="width:160px;height:7px;border-radius:4px;overflow:hidden;display:flex">
+          <div style="width:53.7%;background:linear-gradient(90deg,#00b48a,#4dd9ac)"></div>
+          <div style="width:46.3%;background:linear-gradient(90deg,#c8282a,#ef4444)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vs-side">
+      <div class="vs-alliance-name rad">[5cs]</div>
+      <div class="vs-logo-ring rad"><img src="assets/images/image_3.jpg" alt="5cs Alliance" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+      <div class="vs-tag rad" style="letter-spacing:0">#359</div>
+      <div class="vs-stats">
+        <div class="vs-stat-row"><span class="vs-stat-label">⚔ WAR PWR</span><span class="vs-stat-val">71,887</span></div>
+        <div class="vs-stat-row"><span class="vs-stat-label">👥 MEMBERS</span><span class="vs-stat-val">30</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="bc">
+  <div class="bc-inner">
+    <div class="bc-label" id="bc-label">⚔ Crystal Clash — Battle Start Time</div>
+
+    <div class="bc-times">
+      <div class="bc-time-block">
+        <div class="bc-flag">🌍</div>
+        <div style="display:flex;align-items:baseline;gap:12px;justify-content:center">
+          <div style="text-align:center">
+            <div class="bc-time st" id="server-date-display" style="font-size:1.4rem;color:rgba(251,191,36,.6)">OCT 25</div>
+            <div class="bc-tz">Date</div>
+          </div>
+          <div style="text-align:center">
+            <div class="bc-time st" id="st-time-display">14:00</div>
+            <div class="bc-tz">Server Time (ST)</div>
+          </div>
+          <div style="text-align:center" id="local-block-wrap">
+            <div class="bc-time st" id="local-time-display" style="color:#4dd9ac">--:--</div>
+            <div class="bc-tz" data-t="bcLocalLabel">Your Local Time</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bc-timer-wrap">
+      <div class="bc-timer-label" id="bc-timer-label">Time Remaining</div>
+      <div class="bc-timer">
+        <div class="bc-unit"><span class="bc-num" id="cd-d">--</span><span class="bc-uname">Days</span></div>
+        <span class="bc-colon">:</span>
+        <div class="bc-unit"><span class="bc-num" id="cd-h">--</span><span class="bc-uname">Hours</span></div>
+        <span class="bc-colon">:</span>
+        <div class="bc-unit"><span class="bc-num" id="cd-m">--</span><span class="bc-uname">Mins</span></div>
+        <span class="bc-colon">:</span>
+        <div class="bc-unit"><span class="bc-num" id="cd-s">--</span><span class="bc-uname">Secs</span></div>
+      </div>
+    </div>
+
+    <div class="bc-warn">
+      <div class="bc-warn-icon">🚨</div>
+      <div class="bc-warn-text">
+        <strong id="part-title">Participation is EVERYTHING</strong>
+        <span id="part-desc">Every player missing = buildings lost, crystals uncollected, rallies too small.<br>Block this hour. Be on the map from minute 0. The team that shows up wins.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="c">
+  <div class="tabs-nav" id="main-tabs">
+    <button class="tab-btn active" data-target="tab-general" data-t="tabGeneral">General Info</button>
+    <button class="tab-btn" data-target="tab-legion1" data-t="tabLegion1">Legion 1</button>
+    <button class="tab-btn" data-target="tab-legion2" data-t="tabLegion2">Legion 2</button>
+    <button class="tab-btn" data-target="tab-enemy" data-t="tabEnemy">Enemy Analysis</button>
+  </div>
+<div class="tab-pane active" id="tab-general" style="display: block; animation: fadeInTab 0.4s ease forwards;">
+
+<div class="hero"><div class="hb" data-t="heroBadge"></div><h1>Crystal Clash</h1><p class="hs" data-t="heroSub"></p></div>
+<div class="og">
+<div class="sc"><div class="sl" data-t="statDuration"></div><div class="sv">60 min</div><div class="sd2" data-t="statDurationDetail"></div></div>
+<div class="sc"><div class="sl" data-t="statLegions"></div><div class="sv">2</div><div class="sd2" data-t="statLegionsDetail"></div></div>
+<div class="sc"><div class="sl" data-t="statCombatants"></div><div class="sv">30 + 10</div><div class="sd2" data-t="statCombatantsDetail"></div></div>
+<div class="sc"><div class="sl" data-t="statWin"></div><div class="sv" style="font-size:1.1rem" data-t="statWinValue"></div><div class="sd2" data-t="statWinDetail"></div></div>
+</div>
+
+<!-- WARDEN ROLES SECTION -->
+<div style="margin-top:40px;margin-bottom:40px">
+  <div class="st"><span class="ic" style="background:rgba(139,92,246,.12)">⚔</span><span data-t="rolesTitle">Warden Roles</span></div>
+  <p class="sd" data-t="rolesDesc"></p>
+  <div class="rg" id="rG"></div>
+</div>
+
+<div class="mg">
+  <div class="st"><span class="ic" style="background:rgba(34,211,238,.12)">🗺</span><span data-t="mgTitle">Crystal Plain — Map & Building Priority Guide</span></div>
+  <p class="sd" data-t="mgDesc">This is the Crystal Plain battlefield. Every building generates Alliance Crystal Points every minute you hold it. Know the map, know the priorities, and we control the game from minute zero.</p>
+
+  <!-- MAP IMAGE -->
+  <div class="mg-map-wrap">
+    <!-- Center Axis -->
+    <div class="rm-node pillbox" data-bld="pillbox">
+      <img src="assets/images/pillbox.png" alt="Pillbox" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+320/min</div><div class="rm-name">PILLBOX</div></div>
+    </div>
+    <div class="rm-node command" data-bld="command">
+      <img src="assets/images/bomber.png" alt="Bomber" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+320/min</div><div class="rm-name">BOMBER COMMAND CENTER</div></div>
+    </div>
+    <div class="rm-node ironprison" data-bld="ironprison">
+      <img src="assets/images/ironprison.png" alt="Ironprison" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+2400/min</div><div class="rm-name">CRYSTAL IRONPRISON</div></div>
+    </div>
+    
+    <!-- Left Flank -->
+    <div class="rm-node prison p-nw-inner" data-bld="prison">
+      <img src="assets/images/prison.png" alt="Prison" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+800/min</div><div class="rm-name">CRYSTAL PRISON</div></div>
+    </div>
+    <div class="rm-node prison p-nw-outer" data-bld="prison">
+      <img src="assets/images/prison.png" alt="Prison" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+800/min</div><div class="rm-name">CRYSTAL PRISON</div></div>
+    </div>
+    <div class="rm-node ironhold ih-west" data-bld="ironhold">
+      <img src="assets/images/ironhold.png" alt="Ironhold West" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+1600/min</div><div class="rm-name">CRYSTAL IRONHOLD</div></div>
+    </div>
+    <div class="rm-node energy" data-bld="energy">
+      <img src="assets/images/energy.png" alt="Energy Hub" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+320/min</div><div class="rm-name">ENERGY HUB</div></div>
+    </div>
+    
+    <!-- Right Flank -->
+    <div class="rm-node refine" data-bld="refine">
+      <img src="assets/images/refinement.png" alt="Refinement Center" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+320/min</div><div class="rm-name">REFINEMENT CENTER</div></div>
+    </div>
+    <div class="rm-node ironhold ih-east" data-bld="ironhold">
+      <img src="assets/images/ironhold.png" alt="Ironhold East" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+1600/min</div><div class="rm-name">CRYSTAL IRONHOLD</div></div>
+    </div>
+    <div class="rm-node prison p-se-inner" data-bld="prison">
+      <img src="assets/images/prison.png" alt="Prison" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+800/min</div><div class="rm-name">CRYSTAL PRISON</div></div>
+    </div>
+    <div class="rm-node prison p-se-outer" data-bld="prison">
+      <img src="assets/images/prison.png" alt="Prison" class="game-bld-img">
+      <div class="rm-label"><div class="rm-val">+800/min</div><div class="rm-name">CRYSTAL PRISON</div></div>
+    </div>
+
+    <!-- Map Dynamic Overlay -->
+    <div class="mo-wrap" id="mo-overlay">
+      <div class="mo-close" id="mo-close">&times;</div>
+      <div class="mo-title" id="mo-title">Name</div>
+      <div class="mo-income" id="mo-income">+0/min</div>
+      
+      <div class="mo-stats-grid">
+        <div class="mo-stat">
+          <span class="ms-lbl" id="mo-lbl-phase">Phase</span>
+          <span class="ms-val" id="mo-val-phase">1</span>
+        </div>
+        <div class="mo-stat">
+          <span class="ms-lbl" id="mo-lbl-fc">First Capture</span>
+          <span class="ms-val" id="mo-val-fc">0 / 0</span>
+        </div>
+        <div class="mo-stat">
+          <span class="ms-lbl" id="mo-lbl-hold">Hold (All/Pers)</span>
+          <span class="ms-val" id="mo-val-hold">0 / 0</span>
+        </div>
+      </div>
+
+      <div class="mo-bonus" id="mo-val-bonus">Bonus Effect</div>
+      <div class="mo-desc" id="mo-desc">Gather your legion to secure this building and increase your alliance point generation!</div>
+    </div>
+  </div>
+
+  <!-- CAPTURE PRIORITY LIST -->
+  <div class="st" style="margin-top:8px"><span class="ic" style="background:rgba(239,68,68,.12)">🎯</span><span data-t="mgPriorityTitle">Building Capture Priority — Phase by Phase</span></div>
+  <p class="sd" data-t="mgPriorityDesc">Capture buildings in this exact order. Higher priority = more points per minute + stronger bonus effects. Do not skip ahead — securing bonuses first makes every later capture faster and easier.</p>
+
+  <div class="mg-priority">
+
+    <!-- PHASE 1 CRITICAL -->
+    <div class="mg-phase-header p1" data-t="mgPhase1Label">⚡ PHASE 1 (0:00) — BATTLE OPENS · SMALL BUILDINGS</div>
+
+    <div class="mg-row p1">
+      <div class="mg-num">1</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB5Name">Crystal Ironhold (×2) — East &amp; West</div>
+        <div class="mg-desc" data-t="mgB5Desc">The two flanking powerhouses unlock at the start of the battle (0:00). Strongest available players split to secure these. Controlling both flanks blocks enemy expansion and locks in massive points (+3,200/min).</div>
+        <img src="assets/images/ironhold.png" class="mg-bld-img-mini" alt="Ironhold">
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS5a">+8,000 first</div>
+        <div class="mg-pts" data-t="mgS5b">+1,600/min</div>
+        <div class="mg-effect red" data-t="mgS5c">HIGH VALUE</div>
+      </div>
+    </div>
+
+    <div class="mg-row p1">
+      <div class="mg-num">2</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB1Name">Refinement Center — Top Right</div>
+        <div class="mg-desc" data-t="mgB1Desc">Grab this immediately. It cuts ALL future capture times by 50%. Every building after this takes half the time to take. This is the foundation of our speed.</div>
+        <img src="assets/images/refinement.png" class="mg-bld-img-mini" alt="Refinement Center">
+        
+        <div class="mg-insight purple">
+          <div class="mgi-label why" data-t="whyHeader">⚡ WHY IT MATTERS</div>
+          <p class="mgi-text" data-t="mgB1Why">Faster captures mean you can take enemy buildings in half the time. This is huge for snowballing — the faster you capture, the more buildings you hold, the more points you generate.</p>
+          <div class="mgi-label tip" data-t="tipHeader">💡 STRATEGY TIP</div>
+          <p class="mgi-text" data-t="mgB1Tip">Grab this in the first 30 seconds of Phase 1 to accelerate all future captures. Combined with aggressive play, you can chain-capture buildings before the enemy can react.</p>
+        </div>
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS1a">+1,600 first</div>
+        <div class="mg-pts" data-t="mgS1b">+320/min</div>
+        <div class="mg-effect amber" data-t="mgS1c">-50% CAPTURE TIME</div>
+      </div>
+    </div>
+
+    <div class="mg-row p1">
+      <div class="mg-num">3</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB2Name">Energy Hub — Bottom Left</div>
+        <div class="mg-desc" data-t="mgB2Desc">Halves the cooldown on your Free Teleport. Allows twice as many repositions. Engineers and fast scouts should capture this so the whole team benefits for Phase 2 and 3.</div>
+        <img src="assets/images/energy.png" class="mg-bld-img-mini" alt="Energy Hub">
+
+        <div class="mg-insight cyan">
+          <div class="mgi-label why" data-t="whyHeader">⚡ WHY IT MATTERS</div>
+          <p class="mgi-text" data-t="mgB2Why">Teleport cooldown determines how quickly you can respond to enemy attacks or reinforce your positions. With Energy Hub, your alliance can teleport twice as often — giving you a massive mobility advantage.</p>
+          <div class="mgi-label tip" data-t="tipHeader">💡 STRATEGY TIP</div>
+          <p class="mgi-text" data-t="mgB2Tip">Critical when combined with purchased teleport items. Control this building to keep your alliance mobile and unpredictable across the map.</p>
+        </div>
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS2a">+1,600 first</div>
+        <div class="mg-pts" data-t="mgS2b">+320/min</div>
+        <div class="mg-effect cyan" data-t="mgS2c">-50% TELEPORT CD</div>
+      </div>
+    </div>
+
+    <div class="mg-row p1">
+      <div class="mg-num">4</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB3Name">Crystal Prisons (×4) — Scattered</div>
+        <div class="mg-desc" data-t="mgB3Desc">Four Crystal Prisons across the map. Mid and lower power players claim these immediately. Each gives 800 Alliance CP/min. These are essential for building a point lead before Phase 2.</div>
+        <img src="assets/images/prison.png" class="mg-bld-img-mini" alt="Prison">
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS3a">+4,000 first</div>
+        <div class="mg-pts" data-t="mgS3b">+800/min each</div>
+        <div class="mg-effect green" data-t="mgS3c">STEADY INCOME</div>
+      </div>
+    </div>
+
+    <!-- PHASE 2 -->
+    <div class="mg-phase-header p2" data-t="mgPhase2Label">🛡 PHASE 2 (15:00) — EXPANSION · FLANKS AND MAIN BUILDING UNLOCK</div>
+
+    <div class="mg-row p2">
+      <div class="mg-num">5</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB4Name">Pillbox — Center-North · #1 PRIORITY</div>
+        <div class="mg-desc" data-t="mgB4Desc">The single biggest force multiplier. Gives EVERY troop on our side +15% ATK and +15% DEF. The moment it unlocks at 15:00, our 3 strongest players teleport here immediately. Never let them keep it.</div>
+        <img src="assets/images/pillbox.png" class="mg-bld-img-mini" alt="Pillbox">
+
+        <div class="mg-insight green">
+          <div class="mgi-label why" data-t="whyHeader">⚡ WHY IT MATTERS</div>
+          <p class="mgi-text" data-t="mgB4Why">With Pillbox active, your alliance's troops hit 15% harder and take 15% less damage in every fight across the entire map. It is the core of our battle strength.</p>
+          <div class="mgi-label tip" data-t="tipHeader">💡 STRATEGY TIP</div>
+          <p class="mgi-text" data-t="mgB4Tip">Send your strongest fighters to capture this at the 15:00 mark. Losing Pillbox is like losing 15% of your army's power instantly. Never leave it undefended.</p>
+        </div>
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS4a">+1,600 first</div>
+        <div class="mg-pts" data-t="mgS4b">+320/min</div>
+        <div class="mg-effect red" data-t="mgS4c">+15% ATK &amp; DEF</div>
+      </div>
+    </div>
+
+    <div class="mg-row p2">
+      <div class="mg-num">6</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB6Name">Crystal Ironprison — Dead Center · MAIN OBJECTIVE</div>
+        <div class="mg-desc" data-t="mgB6Desc">The highest-value building on the map unlocks at 15:00. Coordinate a full Commander rally here instantly. This building alone (+2,400/min) often decides the winner in the final 45 minutes.</div>
+        <img src="assets/images/ironprison.png" class="mg-bld-img-mini" alt="Ironprison">
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS6a">+12,000 first</div>
+        <div class="mg-pts" data-t="mgS6b">+2,400/min</div>
+        <div class="mg-effect red" data-t="mgS6c">HIGHEST VALUE</div>
+      </div>
+    </div>
+
+    <div class="mg-row p2">
+      <div class="mg-num">7</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB7Name">Bomber Command Center — Bottom Center</div>
+        <div class="mg-desc" data-t="mgB7Desc">Unlocks at 15:00. Use it to soften the Ironprison garrison. Launches airstrikes on enemy-held buildings. Assign one dedicated mid-power player to hold this and bombard the center.</div>
+        <img src="assets/images/bomber.png" class="mg-bld-img-mini" alt="Bomber Command">
+
+        <div class="mg-insight red">
+          <div class="mgi-label why" data-t="whyHeader">⚡ WHY IT MATTERS</div>
+          <p class="mgi-text" data-t="mgB7Why">Airstrike power increases with each strike, stacking up to 4 times. This severely weakens enemy garrisons, making it much easier for our rallies to break through entrenched positions.</p>
+          <div class="mgi-label tip" data-t="tipHeader">💡 STRATEGY TIP</div>
+          <p class="mgi-text" data-t="mgB7Tip">Coordinate bomber strikes with our main attack force. Bomb the Ironprison 3-4 times, then hit it with a rally while defenders are debuffed. Timing is critical.</p>
+        </div>
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS7a">+1,600 first</div>
+        <div class="mg-pts" data-t="mgS7b">+320/min</div>
+        <div class="mg-effect amber" data-t="mgS7c">AIRSTRIKE ×4</div>
+      </div>
+    </div>
+
+    <!-- PHASE 3 -->
+    <div class="mg-phase-header p3" data-t="mgPhase3Label">💎 PHASE 3 (35:00) — FINAL RECKONING · CRYSTAL DEPOTS</div>
+
+    <div class="mg-row p3">
+      <div class="mg-num">8</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB8Name">Crystal Depots — Scattered Randomly</div>
+        <div class="mg-desc" data-t="mgB8Desc">Appear in the final phase. Engineers must be ready to teleport and collect immediately. +20% bonus CP with Engineer role. These can flip a close score at the very end.</div>
+        <div class="gcc-emoji" style="margin-top:10px;font-size:32px">💎</div>
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS8a">Variable</div>
+        <div class="mg-pts" data-t="mgS8b">Large Bonus</div>
+        <div class="mg-effect green" data-t="mgS8c">+20% ENGINEER</div>
+      </div>
+    </div>
+
+    <div class="mg-row p1">
+      <div class="mg-num">9</div>
+      <div class="mg-info">
+        <div class="mg-name" data-t="mgB9Name">Scattered Crystals — Continuous</div>
+        <div class="mg-desc" data-t="mgB9Desc">Crystals dropped during fights. Roaming Engineers should sweep the map throughout the battle, especially near contested Ironholds and the center Ironprison.</div>
+        <div class="gcc-emoji" style="margin-top:10px;font-size:32px">✨</div>
+      </div>
+      <div class="mg-badge-col">
+        <div class="mg-pts" data-t="mgS9a">Free CP</div>
+        <div class="mg-pts" data-t="mgS9b">All battle</div>
+        <div class="mg-effect green" data-t="mgS9c">NEVER IGNORE</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="is" style="margin-top: 40px; border-top: 2px solid rgba(255, 107, 107, 0.2); padding-top: 40px;">
+  <div class="st"><span class="ic" style="background:rgba(255,107,107,.12)">🚨</span><span data-t="importantTitle">Important Pre-Battle Preparation</span></div>
+  <p class="sd" style="margin-bottom: 20px;" data-t="importantDesc">Do these BEFORE the battle starts — they can make the difference between winning and losing.</p>
+  <div class="ig" id="iG"></div>
+</div>
+
+
+</div><div class="tab-pane" id="tab-legion1" style="display: none; animation: fadeInTab 0.4s ease forwards;">
+<!-- LEGION 1 ROSTER -->
+<div class="lr">
+  <div class="st"><span class="ic">👑</span><span data-t="l1Title">LEO Legion 1 — Roster & In-Game Role Assignments</span></div>
+  <p class="sd" data-t="l1Desc">30 Combatants split by power into 6 Commanders / 18 Warriors / 6 Engineers (including Sweep Captain). 10 Reserves assigned as 3 Warriors and 7 Engineers.</p>
+
+  <div class="lr-summary">
+    <div class="lr-sum-item"><span class="lr-sum-val">15.0B</span><span class="lr-sum-lbl" data-t="hrTotalPwr">Total Power</span></div>
+    <div class="lr-sum-item"><span class="lr-sum-val">150.1K</span><span class="lr-sum-lbl" data-t="hrPwr">War Power</span></div>
+    <div class="lr-sum-item"><span class="lr-sum-val">30</span><span class="lr-sum-lbl" data-t="statCombatants">Combatants</span></div>
+    <div class="lr-sum-item"><span class="lr-sum-val">10</span><span class="lr-sum-lbl" data-t="statReserves">Reserves</span></div>
+  </div>
+
+  <div class="lr-table-wrap">
+    <table class="lr-tbl">
+      <thead><tr><th data-t="thRank">Rank</th><th data-t="thWarden">Warden</th><th data-t="thTotalPower">Total Power</th><th data-t="thWarPower">War Power</th><th data-t="thStatus">Status</th><th data-t="thRole">Assigned Role</th></tr></thead>
+      <tbody id="legion1-roster">
+        <tr><td><span class="lr-rank-num top">1</span></td><td><span class="lr-name">XXMAXIMUSSXX</span></td><td><span class="lr-power">932.3M</span></td><td><span class="lr-power" style="color:var(--cyan)">8,605</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">2</span></td><td><span class="lr-name">Neil McCauley</span></td><td><span class="lr-power">568.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">8,243</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">3</span></td><td><span class="lr-name">Ivana</span></td><td><span class="lr-power">927.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">7,354</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign purple" title="Commander (Assassin Role)">🗡️ Assassin · Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">4</span></td><td><span class="lr-name">Malenia</span></td><td><span class="lr-power">665.3M</span></td><td><span class="lr-power" style="color:var(--cyan)">6,791</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign purple" title="Commander (Assassin Role)">🗡️ Assassin · Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">5</span></td><td><span class="lr-name">Moon</span></td><td><span class="lr-power">471.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">6,360</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num">6</span></td><td><span class="lr-name">Natalia</span></td><td><span class="lr-power">566.3M</span></td><td><span class="lr-power" style="color:var(--cyan)">5,216</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num">7</span></td><td><span class="lr-name">Benjamin2102</span></td><td><span class="lr-power">250.8M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,970</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">8</span></td><td><span class="lr-name">Susbko</span></td><td><span class="lr-power">450.0M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,893</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">9</span></td><td><span class="lr-name">König Arschkuh</span></td><td><span class="lr-power">475.7M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,759</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">10</span></td><td><span class="lr-name">ChAl0t</span></td><td><span class="lr-power">257.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,649</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">11</span></td><td><span class="lr-name">Peck</span></td><td><span class="lr-power">434.9M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,571</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">12</span></td><td><span class="lr-name">Sasha</span></td><td><span class="lr-power">340.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,501</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">13</span></td><td><span class="lr-name">jojo</span></td><td><span class="lr-power">235.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,483</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">14</span></td><td><span class="lr-name">Joi</span></td><td><span class="lr-power">338.1M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,464</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">15</span></td><td><span class="lr-name">Avl</span></td><td><span class="lr-power">497.6M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,453</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">16</span></td><td><span class="lr-name">Sparta</span></td><td><span class="lr-power">335.7M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,406</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">17</span></td><td><span class="lr-name">Anita</span></td><td><span class="lr-power">322.4M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,393</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">18</span></td><td><span class="lr-name">MiaHenry</span></td><td><span class="lr-power">382.7M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,318</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">19</span></td><td><span class="lr-name">أبو إلياس</span></td><td><span class="lr-power">403.5M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,308</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">20</span></td><td><span class="lr-name">Peace</span></td><td><span class="lr-power">314.6M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,296</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">21</span></td><td><span class="lr-name">Gen</span></td><td><span class="lr-power">182.4M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,217</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">22</span></td><td><span class="lr-name">Carl</span></td><td><span class="lr-power">443.6M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,198</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">23</span></td><td><span class="lr-name">Witch</span></td><td><span class="lr-power">368.0M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,071</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">24</span></td><td><span class="lr-name">Hantu Laut</span></td><td><span class="lr-power">339.4M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,037</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td colspan="6" class="lr-section-header" data-t="engHdr">🔨 ENGINEERS — Bottom 6 Power (Sweep Team)</td></tr>
+        <tr><td><span class="lr-rank-num r5-badge" style="background:#f59e0b;color:#fff">CPT</span></td><td><span class="lr-name r5">Morgana (Sweep Captain)</span></td><td><span class="lr-power r5">362.8M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,235</span></td><td><span class="lr-status" style="background:#10b981;color:white;padding:2px 6px;border-radius:4px;font-weight:bold;font-size:0.7rem;" data-t="stCaptain">CAPTAIN</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">26</span></td><td><span class="lr-name">Zeyna</span></td><td><span class="lr-power">270.2M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,147</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">27</span></td><td><span class="lr-name">Chieftain</span></td><td><span class="lr-power">408.5M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,060</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">28</span></td><td><span class="lr-name">mashaleh</span></td><td><span class="lr-power">270.1M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,054</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">29</span></td><td><span class="lr-name">Xanna</span></td><td><span class="lr-power">272.5M</span></td><td><span class="lr-power" style="color:var(--cyan)">3,040</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">30</span></td><td><span class="lr-name">Kucing Garong</span></td><td><span class="lr-power">160.8M</span></td><td><span class="lr-power" style="color:var(--cyan)">2,186</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td colspan="6" class="lr-section-header" data-t="rsvHdr">🔵 RESERVES — Enter After Match Starts</td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">wo0t7</span></td><td><span class="lr-power" style="color:#6b7280">451.9M</span></td><td><span class="lr-power" style="color:#6b7280">3,600</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">маня</span></td><td><span class="lr-power" style="color:#6b7280">310.6M</span></td><td><span class="lr-power" style="color:#6b7280">2,946</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Reze</span></td><td><span class="lr-power" style="color:#6b7280">220.9M</span></td><td><span class="lr-power" style="color:#6b7280">2,898</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">EnoKez971</span></td><td><span class="lr-power" style="color:#6b7280">270.3M</span></td><td><span class="lr-power" style="color:#6b7280">2,836</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">BoZo</span></td><td><span class="lr-power" style="color:#6b7280">251.2M</span></td><td><span class="lr-power" style="color:#6b7280">2,721</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">КрисКира</span></td><td><span class="lr-power" style="color:#6b7280">248.4M</span></td><td><span class="lr-power" style="color:#6b7280">2,657</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">PAPI SALTY</span></td><td><span class="lr-power" style="color:#6b7280">285.7M</span></td><td><span class="lr-power" style="color:#6b7280">2,626</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Alexis_Tan</span></td><td><span class="lr-power" style="color:#6b7280">211.6M</span></td><td><span class="lr-power" style="color:#6b7280">2,575</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">morph</span></td><td><span class="lr-power" style="color:#6b7280">265.3M</span></td><td><span class="lr-power" style="color:#6b7280">2,540</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">RAGHAV</span></td><td><span class="lr-power" style="color:#6b7280">306.0M</span></td><td><span class="lr-power" style="color:#6b7280">2,487</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+<!-- FIRST CAPTURE ASSIGNMENTS -->
+<div class="lr" style="margin-top: 40px; border-top: 2px solid rgba(251,191,36,0.2); padding-top: 40px;">
+  <div class="st"><span class="ic" style="background:rgba(251,191,36,.12)">🚩</span><span data-t="fcTitle">Phase 1: First Capture Assignments (0:00)</span></div>
+  <p class="sd" data-t="fcDesc">All 24 Warriors & Commanders are assigned to buildings below. The 6 Crystal Engineers (Sweep Team) do NOT capture buildings — they fan out to collect Crystal Shards from minute 0. If you are on this list, be online at minute 0 and immediately send troops to your assigned building.</p>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;margin-bottom:20px">
+    
+    <!-- Crystal Ironhold Opponent Side -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.2);border-radius:10px;padding:16px;box-shadow:inset 0 0 20px rgba(251,191,36,0.05)">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB7">🔷 Crystal Ironhold (Opponent Side)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB7Desc">Most Important: Massive 1,600 CP/min generation</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Neil McCauley (LEAD)</span>
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ XXMAXIMUSSXX</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Avl</span>
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Natalia</span>
+      </div>
+    </div>
+
+    <!-- Crystal Ironhold Our Side -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.2);border-radius:10px;padding:16px;box-shadow:inset 0 0 20px rgba(251,191,36,0.05)">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB8">🔷 Crystal Ironhold (Our Side)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB8Desc">Most Important: Massive 1,600 CP/min generation</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(168,85,247,0.25);color:#c084fc;border:1px solid rgba(168,85,247,0.5);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🗡️ Ivana (ASSASSIN / LEAD)</span>
+        <span style="background:rgba(168,85,247,0.25);color:#c084fc;border:1px solid rgba(168,85,247,0.5);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🗡️ Malenia (ASSASSIN)</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Peace</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Sparta</span>
+      </div>
+    </div>
+
+    <!-- Refinement Center -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.1);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB1">⚡ Refinement Center</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB1Desc">First Capture: Cuts all future capture times by 50%</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Moon (LEAD)</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Susbko</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ König Arschkuh</span>
+      </div>
+    </div>
+
+    <!-- Energy Hub -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.1);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB2">⚡ Energy Hub</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB2Desc">First Capture: Halves Teleport cooldown</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Peck (LEAD)</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Carl</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Sasha</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 1 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB3">⛓ Crystal Prison 1 (Top Left)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ jojo</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Joi</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Anita</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 2 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB4">⛓ Crystal Prison 2 (Top Right)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ MiaHenry</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ أبو إلياس</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Witch</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 3 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB5">⛓ Crystal Prison 3 (Bottom Left)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Benjamin2102</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ ChAl0t</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 4 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB6">⛓ Crystal Prison 4 (Bottom Right)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Gen</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Hantu Laut</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Sweep Team -->
+  <div style="background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);border-radius:10px;padding:16px;margin-top:10px">
+    <div style="font-weight:800;color:#10b981;margin-bottom:8px;font-size:1.05rem" data-t="fcSweepTitle">🔨 Crystal Engineers — Sweep Team</div>
+    <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcSweepDesc">Fan out from minute 0 to collect Crystal Shards across the map. Led by Morgana.</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <span style="background:#10b981;color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Morgana (CAPTAIN)</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Chieftain</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 mashaleh</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Xanna</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Zeyna</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Kucing Garong</span>
+    </div>
+  </div>
+</div>
+
+
+</div>
+<div class="tab-pane" id="tab-legion2" style="display: none; animation: fadeInTab 0.4s ease forwards;">
+<!-- LEGION 2 ROSTER -->
+<div class="lr" style="margin-top: 40px; border-top: 2px solid rgba(34,211,238,0.2); padding-top: 40px;">
+  <div class="st" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;"><div><span class="ic" style="background:rgba(34,211,238,.12)">🦁</span><span data-t="l2Title">LEO Legion 2 — Roster &amp; In-Game Role Assignments</span></div><div style="background:rgba(251,191,36,0.15); color:var(--gold); padding:4px 10px; border-radius:6px; font-size:0.85rem; font-weight:800;">⏱ MATCH TIME: 12:00 ST</div></div>
+  <p class="sd" data-t="l2Desc">Legion 2 faces a separate opponent. 30 Combatants split by power into 6 Commanders / 18 Warriors / 6 Engineers. Reserves stay on the bench — no role needed.</p>
+  <div style="background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#ef4444; padding:12px 16px; border-radius:8px; margin-bottom: 24px; font-weight:800; display:flex; align-items:center; gap:10px;"><span style="font-size:1.2rem">⚠</span> <span data-t="l2MatchTime">WARNING: Legion - 2 Match Time: 12:00 ST</span></div>
+  
+  <div class="lr-summary">
+    <div class="lr-stat"><div class="lrs-val gold">104.8K</div><div class="lrs-label" data-t="hrPwr">Alliance War Power</div></div>
+    <div class="lr-stat"><div class="lrs-val">30 + 10</div><div class="lrs-label" data-t="hrCat">Combat + Reserve</div></div>
+    <div class="lr-stat"><div class="lrs-val gold">6</div><div class="lrs-label" data-t="hrCmd">⭐ Commanders</div></div>
+    <div class="lr-stat"><div class="lrs-val blue">18</div><div class="lrs-label" data-t="hrWar">⚔ Warriors</div></div>
+    <div class="lr-stat"><div class="lrs-val green">6</div><div class="lrs-label" data-t="hrEng">🔨 Engineers</div></div>
+    <div class="lr-stat"><div class="lrs-val gold">4,630</div><div class="lrs-label" data-t="l2hrTop">Top Combatant (Toddy)</div></div>
+  </div>
+
+  <div class="lr-table-wrap">
+    <table class="lr-tbl">
+      <thead><tr><th data-t="thRank">Rank</th><th data-t="thWarden">Warden</th><th data-t="thWarPower">War Power</th><th data-t="thStatus">Status</th><th data-t="thRole">Assigned Role</th></tr></thead>
+      <tbody id="legion2-roster">
+        <tr><td><span class="lr-rank-num top">1</span></td><td><span class="lr-name">Toddy</span></td><td><span class="lr-power" style="color:var(--cyan)">4,630</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">2</span></td><td><span class="lr-name">Maestro</span></td><td><span class="lr-power" style="color:var(--cyan)">3,768</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">3</span></td><td><span class="lr-name">Drew</span></td><td><span class="lr-power" style="color:var(--cyan)">3,628</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">4</span></td><td><span class="lr-name">Kasliキャスリィ</span></td><td><span class="lr-power" style="color:var(--cyan)">3,367</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num top">5</span></td><td><span class="lr-name">MarvelL</span></td><td><span class="lr-power" style="color:var(--cyan)">3,337</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num">6</span></td><td><span class="lr-name">UfuK</span></td><td><span class="lr-power" style="color:var(--cyan)">3,284</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign gold">⭐ Commander</span></td></tr>
+        <tr><td><span class="lr-rank-num">7</span></td><td><span class="lr-name">Konan</span></td><td><span class="lr-power" style="color:var(--cyan)">3,265</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">8</span></td><td><span class="lr-name">Malinka</span></td><td><span class="lr-power" style="color:var(--cyan)">3,211</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">9</span></td><td><span class="lr-name">Inosuke</span></td><td><span class="lr-power" style="color:var(--cyan)">3,199</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">10</span></td><td><span class="lr-name">Nath</span></td><td><span class="lr-power" style="color:var(--cyan)">3,191</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">11</span></td><td><span class="lr-name">Шымкент 17</span></td><td><span class="lr-power" style="color:var(--cyan)">2,928</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">12</span></td><td><span class="lr-name">Kenny Wilson</span></td><td><span class="lr-power" style="color:var(--cyan)">2,901</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">13</span></td><td><span class="lr-name">sidor8052</span></td><td><span class="lr-power" style="color:var(--cyan)">2,807</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">14</span></td><td><span class="lr-name">Николай</span></td><td><span class="lr-power" style="color:var(--cyan)">2,801</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">15</span></td><td><span class="lr-name">black widow</span></td><td><span class="lr-power" style="color:var(--cyan)">2,774</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">16</span></td><td><span class="lr-name">베르님</span></td><td><span class="lr-power" style="color:var(--cyan)">2,717</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">17</span></td><td><span class="lr-name">Megumi Fushiguro</span></td><td><span class="lr-power" style="color:var(--cyan)">2,642</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">18</span></td><td><span class="lr-name">Florante</span></td><td><span class="lr-power" style="color:var(--cyan)">2,545</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">19</span></td><td><span class="lr-name">义7MO MAHER义</span></td><td><span class="lr-power" style="color:var(--cyan)">2,538</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">20</span></td><td><span class="lr-name">kopek1998</span></td><td><span class="lr-power" style="color:var(--cyan)">2,469</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">21</span></td><td><span class="lr-name">Maria13</span></td><td><span class="lr-power" style="color:var(--cyan)">2,465</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">22</span></td><td><span class="lr-name">Tobery</span></td><td><span class="lr-power" style="color:var(--cyan)">2,462</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">23</span></td><td><span class="lr-name">Miss Alexa</span></td><td><span class="lr-power" style="color:var(--cyan)">2,453</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num">24</span></td><td><span class="lr-name">kezza3</span></td><td><span class="lr-power" style="color:var(--cyan)">2,400</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td colspan="5" class="lr-section-header" data-t="engHdr">🔨 ENGINEERS — Bottom 6 Power</td></tr>
+        <tr><td><span class="lr-rank-num">25</span></td><td><span class="lr-name">⚙ BTATS ⚙</span></td><td><span class="lr-power" style="color:var(--cyan)">2,351</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">26</span></td><td><span class="lr-name">BlackCity</span></td><td><span class="lr-power" style="color:var(--cyan)">2,335</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">27</span></td><td><span class="lr-name">Sunflower</span></td><td><span class="lr-power" style="color:var(--cyan)">2,241</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">28</span></td><td><span class="lr-name">Yurgen</span></td><td><span class="lr-power" style="color:var(--cyan)">2,211</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">29</span></td><td><span class="lr-name">Sasha 972</span></td><td><span class="lr-power" style="color:var(--cyan)">2,113</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num">30</span></td><td><span class="lr-name">XXMAXIXX</span></td><td><span class="lr-power" style="color:var(--cyan)">1,980</span></td><td><span class="lr-status cbt" data-t="stCombat">COMBAT</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td colspan="5" class="lr-section-header" data-t="rsvHdr">🔵 RESERVES — Enter After Match Starts</td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">BankfraudoBeggin</span></td><td><span class="lr-power" style="color:#6b7280">2,116</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">aja</span></td><td><span class="lr-power" style="color:#6b7280">2,110</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">FUNTIK</span></td><td><span class="lr-power" style="color:#6b7280">2,103</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign blue">⚔ Warrior</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Chaosqueen</span></td><td><span class="lr-power" style="color:#6b7280">2,097</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Cgds</span></td><td><span class="lr-power" style="color:#6b7280">2,095</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Dragon Cavalry</span></td><td><span class="lr-power" style="color:#6b7280">2,075</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">cowgirl</span></td><td><span class="lr-power" style="color:#6b7280">1,901</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Анастасия_М</span></td><td><span class="lr-power" style="color:#6b7280">1,857</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">Zombie</span></td><td><span class="lr-power" style="color:#6b7280">1,796</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+        <tr><td><span class="lr-rank-num" style="background:#4b5563">-</span></td><td><span class="lr-name" style="color:#9ca3af">kiriam</span></td><td><span class="lr-power" style="color:#6b7280">1,733</span></td><td><span class="lr-status rsv" data-t="stReserve">RESERVE</span></td><td><span class="lr-role-assign green">🔨 Engineer</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- LEGION 2 FIRST CAPTURE ASSIGNMENTS -->
+<div class="lr" style="margin-top: 40px; border-top: 2px solid rgba(251,191,36,0.2); padding-top: 40px;">
+  <div class="st"><span class="ic" style="background:rgba(251,191,36,.12)">🚩</span><span data-t="fcTitle">Phase 1: First Capture Assignments (0:00)</span></div>
+  <p class="sd" data-t="fcDesc">All 24 Warriors & Commanders are assigned to buildings below. The 6 Crystal Engineers (Sweep Team) do NOT capture buildings — they fan out to collect Crystal Shards from minute 0. If you are on this list, be online at minute 0 and immediately send troops to your assigned building.</p>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;margin-bottom:20px">
+    
+    <!-- Crystal Ironhold Opponent Side -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.2);border-radius:10px;padding:16px;box-shadow:inset 0 0 20px rgba(251,191,36,0.05)">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB7">🔷 Crystal Ironhold (Opponent Side)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB7Desc">Most Important: Massive 1,600 CP/min generation</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Toddy (LEAD)</span>
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Maestro</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Konan</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Malinka</span>
+      </div>
+    </div>
+
+    <!-- Crystal Ironhold Our Side -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.2);border-radius:10px;padding:16px;box-shadow:inset 0 0 20px rgba(251,191,36,0.05)">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB8">🔷 Crystal Ironhold (Our Side)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB8Desc">Most Important: Massive 1,600 CP/min generation</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Drew (LEAD)</span>
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ Kasliキャスリィ</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Inosuke</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Nath</span>
+      </div>
+    </div>
+
+    <!-- Refinement Center -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.1);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB1">⚡ Refinement Center</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB1Desc">First Capture: Cuts all future capture times by 50%</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ MarvelL (LEAD)</span>
+        <span style="background:var(--gold);color:#000;padding:4px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⭐ UfuK</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Шымкент 17</span>
+      </div>
+    </div>
+
+    <!-- Energy Hub -->
+    <div style="background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.1);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--gold);margin-bottom:4px;font-size:1.1rem" data-t="fcB2">⚡ Energy Hub</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcB2Desc">First Capture: Halves Teleport cooldown</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Kenny Wilson (LEAD)</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ sidor8052</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Николай</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 1 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB3">⛓ Crystal Prison 1 (Top Left)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ black widow</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ 베르님</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Megumi Fushiguro</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 2 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB4">⛓ Crystal Prison 2 (Top Right)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Florante</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ 义7MO MAHER义</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ kopek1998</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 3 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB5">⛓ Crystal Prison 3 (Bottom Left)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Maria13</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Tobery</span>
+      </div>
+    </div>
+
+    <!-- Crystal Prison 4 -->
+    <div style="background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:16px">
+      <div style="font-weight:800;color:var(--t1);margin-bottom:4px;font-size:1rem" data-t="fcB6">⛓ Crystal Prison 4 (Bottom Right)</div>
+      <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcBxDesc">First Capture: Instant CP Bonus</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ Miss Alexa</span>
+        <span style="background:rgba(59,130,246,.2);color:var(--cyan);border:1px solid rgba(59,130,246,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">⚔ kezza3</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Sweep Team -->
+  <div style="background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);border-radius:10px;padding:16px;margin-top:10px">
+    <div style="font-weight:800;color:#10b981;margin-bottom:8px;font-size:1.05rem" data-t="fcSweepTitle">🔨 Crystal Engineers — Sweep Team</div>
+    <div style="font-size:0.8rem;color:var(--t3);margin-bottom:12px" data-t="fcSweepDesc2">Fan out from minute 0 to collect Crystal Shards across the map.</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 ⚙ BTATS ⚙</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 BlackCity</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Sunflower</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Yurgen</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 Sasha 972</span>
+      <span style="background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.4);padding:3px 10px;border-radius:12px;font-size:0.75rem;font-weight:700">🔨 XXMAXIXX</span>
+    </div>
+  </div>
+</div>
+</div>
+<div class="tab-pane" id="tab-enemy" style="display: none; animation: fadeInTab 0.4s ease forwards;">
+
+<!-- TOP 15 THREATS -->
+<div class="lr" style="margin-bottom: 40px;">
+  <div class="st"><span class="ic" style="background:rgba(239,68,68,.12)">☠️</span><span data-t="enemyTitle">Enemy Analysis — Top 15 Threats</span></div>
+  <p class="sd" data-t="enemyDesc">Top 15 wardens from [Fam] Family (#349) ranked by Total Power. Currently 30/30 combatants.</p>
+  
+  <div class="lr-table-wrap">
+    <table class="lr-tbl">
+      <thead>
+        <tr>
+          <th data-t="thRank">Rank</th>
+          <th data-t="thEnemyPlayer">Enemy Player</th>
+          <th data-t="thEnemyPower">Total Power</th>
+          <th data-t="thEnemyFC">Enemy FC</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="lr-rank-num top">1</span></td>
+          <td><span class="lr-name" style="color:#ef4444;font-weight:900">kpar</span></td>
+          <td><span class="lr-power">1.2B</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R5 Leader)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num top">2</span></td>
+          <td><span class="lr-name" style="color:#ef4444;font-weight:900">iAR4Sale</span></td>
+          <td><span class="lr-power">945.8M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num top">3</span></td>
+          <td><span class="lr-name" style="color:#ef4444;font-weight:900">KhaoticQueen</span></td>
+          <td><span class="lr-power">821.5M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">4</span></td>
+          <td><span class="lr-name">Growlie</span></td>
+          <td><span class="lr-power">550.9M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">5</span></td>
+          <td><span class="lr-name">사루만</span></td>
+          <td><span class="lr-power">537.8M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">6</span></td>
+          <td><span class="lr-name">JaySlayer</span></td>
+          <td><span class="lr-power">525.6M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">7</span></td>
+          <td><span class="lr-name">squishy squid</span></td>
+          <td><span class="lr-power">469.8M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">8</span></td>
+          <td><span class="lr-name">Kiss Kigol</span></td>
+          <td><span class="lr-power">467.2M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">9</span></td>
+          <td><span class="lr-name">_king_</span></td>
+          <td><span class="lr-power">461.7M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">10</span></td>
+          <td><span class="lr-name">Heiiznberg</span></td>
+          <td><span class="lr-power">425.1M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">11</span></td>
+          <td><span class="lr-name">Shawky</span></td>
+          <td><span class="lr-power">417.3M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">12</span></td>
+          <td><span class="lr-name">Gordan</span></td>
+          <td><span class="lr-power">412.9M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">13</span></td>
+          <td><span class="lr-name">艾 Vee 艾</span></td>
+          <td><span class="lr-power">406.5M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">14</span></td>
+          <td><span class="lr-name">Osirus</span></td>
+          <td><span class="lr-power">400.0M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+        <tr>
+          <td><span class="lr-rank-num">15</span></td>
+          <td><span class="lr-name">cadas</span></td>
+          <td><span class="lr-power">389.7M</span></td>
+          <td><span class="lr-role-assign" style="color:var(--t3)">FC5 (R4)</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- PHASE PREDICTION -->
+  <div style="background:var(--card);border:1px solid var(--bdr);border-top:3px solid var(--amber);border-radius:10px;padding:22px;margin-bottom:18px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-bottom:16px" data-t="daPhaseTitle">🗓 BATTLE PHASE PREDICTION — HOW THIS MATCH PLAYS OUT</div>
+    
+    <div style="border-left:3px solid var(--blue);padding-left:14px;margin-bottom:18px">
+      <div style="color:var(--blue);font-weight:700;font-size:.9rem;margin-bottom:6px" data-t="daP1Title">Phase 1 (0:00–15:00) · Opener — Map Control & Speed</div>
+      <p style="color:var(--t2);font-size:.83rem;line-height:1.7" data-t="daP1Desc">Moon (471.2M), Susbko (450.0M), and König Arschkuh (475.7M) open Refinement Center at 0:00 to reduce capture time by 50%. Peck (434.9M), Carl (443.6M), and Sasha (340.2M) secure Energy Hub. Neil McCauley (568.2M / 8,243 WP), XXMAXIMUSSXX (932.3M), Avl (497.6M), and Natalia (566.3M) lock down the Opponent's Crystal Ironhold. Assassins Ivana (927.2M) and Malenia (665.3M) lock down our side's Ironhold and hunt wandering enemy units. Morgana's Sweep Team fans out for shards.</p>
+    </div>
+
+    <div style="border-left:3px solid var(--purple);padding-left:14px;margin-bottom:18px">
+      <div style="color:var(--purple);font-weight:700;font-size:.9rem;margin-bottom:6px" data-t="daP2Title">Phase 2 (15:00–35:00) · The Pillbox War — Battle for Center</div>
+      <p style="color:var(--t2);font-size:.83rem;line-height:1.7" data-t="daP2Desc">Pillbox opens at 15:00. XXMAXIMUSSXX (932.3M) and Neil McCauley (568.2M / 8,243 WP) march directly on Pillbox to secure the +15% ATK/DEF team buff. If [Fam] apex leader kpar (1.2B) or iAR4Sale (945.8M) attempts to contest, coordinate immediate reinforcements with Ivana (927.2M) and Malenia (665.3M). Mid-power commanders firmly hold side prisons and hubs.</p>
+    </div>
+
+    <div style="border-left:3px solid var(--amber);padding-left:14px">
+      <div style="color:var(--amber);font-weight:700;font-size:.9rem;margin-bottom:6px" data-t="daP3Title">Phase 3 (35:00–60:00) · Final Reckoning — Coordinated Rallies & Shards</div>
+      <p style="color:var(--t2);font-size:.83rem;line-height:1.7" data-t="daP3Desc">Ironprison unlocks. Neil McCauley + XXMAXIMUSSXX coordinate massive rallies on the Ironprison. While [Fam] has kpar (1.2B) and iAR4Sale (945.8M), LEO's organized joint rallies, 8 titans in the 400M+ bracket, and active shard sweeping will control the battlefield and secure victory.</p>
+    </div>
+  </div>
+
+    <!-- FINAL VERDICT -->
+  <div style="background:linear-gradient(135deg,rgba(250,204,21,.1) 0%,rgba(20,30,50,0) 100%);border:1px solid rgba(250,204,21,.2);border-radius:10px;padding:30px 20px;text-align:center;margin-bottom:18px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px" data-t="daFinalTitle">⚔ FINAL VERDICT</div>
+    <div style="font-size:1.6rem;font-weight:900;color:var(--amber);margin-bottom:10px" data-t="daFinalSub">LEO LEADS AT THE TOP — COORDINATION AND OBJECTIVE CONTROL WILL DECIDE</div>
+    <p style="color:var(--t2);font-size:.9rem;line-height:1.8;max-width:680px;margin:0 auto" data-t="daFinalDesc">LEO enters the match with a clear Hero Power advantage among the leading players. The top five total 375.7M versus 304.1M for [5cs], an advantage of about 23.5%. ZanoZa (76.0M) is the main enemy threat, but XXMAXIMUSSXX (86.4M), Ivana (81.1M), and Malenia (79.4M) all rank higher. The advantage narrows to 11.1% across the top 10, 6.8% across the top 15, and 3.0% across the top 25, so this is not an easy match. LEO is favored if it avoids isolated attacks on ZanoZa, uses fully coordinated rallies, holds at least one Crystal Ironhold and the Refinement Center, controls Pillbox, and collects shards continuously.</p>
+
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:24px">
+      <div style="text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--green);font-family:'JetBrains Mono',monospace">LEO +23.5%</div><div style="font-size:.72rem;color:var(--t3)" data-t="daFinalBox1">Top 5 Hero Power</div></div>
+      <div style="text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--gold);font-family:'JetBrains Mono',monospace">ZanoZa 76.0M</div><div style="font-size:.72rem;color:var(--t3)" data-t="daFinalBox2">Main [5cs] Threat</div></div>
+      <div style="text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--glow);font-family:'JetBrains Mono',monospace">LEO +11.1%</div><div style="font-size:.72rem;color:var(--t3)" data-t="daFinalBox3">Top 10 Hero Power</div></div>
+      <div style="text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--cyan);font-family:'JetBrains Mono',monospace">LEO +3.0%</div><div style="font-size:.72rem;color:var(--t3)" data-t="daFinalBox4">Top 25 Hero Power</div></div>
+    </div>
+  </div>
+
+<!-- END DEEP ANALYSIS SECTION -->
+
+
+
+
+
+</div>
+
+<script>
+  (function() {
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        tabPanes.forEach(p => {
+          p.classList.remove('active');
+          p.style.display = 'none';
+        });
+
+        const targetId = btn.getAttribute('data-target');
+        const targetPane = document.getElementById(targetId);
+        if (targetPane) {
+          targetPane.classList.add('active');
+          targetPane.style.display = 'block';
+        }
+      });
+    });
+  })();
+</script>
+
+<div class="fo"><p data-t="footerText">LEO Alliance — Crystal Clash Battle Guide</p></div>
+</div>
+<script src="assets/js/countdown.js?v=2.0.2"></script>
+<script src="assets/js/main_1.js?v=2.0.0"></script>
+<script src="assets/js/lang_ext.js?v=2.0.0"></script>
+<script src="assets/js/tactics_data.js?v=2.0.0"></script>
+<script src="assets/js/tactics.js?v=2.0.0"></script>
+<script src="assets/js/rosters.js?v=1.6.3"></script>
+<script src="assets/js/enemy_roster.js?v=1.0.1"></script>
+<script src="assets/js/final_verdict.js?v=1.0.0"></script>
+</body></html>
